@@ -2,7 +2,7 @@
 
 ## 2026-12-02
 
-- [세계수의 미궁 V 한국어 패치 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.0): 최초 배포. 북미판 UNDUB CIA용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 설치용 CIA 하나로 동작(Luma 파일 불필요), 한글 키보드·이름 뒤 조사 자동 처리, 오프닝 자막·로고·그림 한글화. 정적 검사·에뮬레이터 확인, 실기 전체 플레이 미확인. 원본 CIA 미포함.
+- [세계수의 미궁 V 한국어 패치 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.0): 다른 분이 공개한 한국어 패치 테스트판을 이어받아 개선한 버전. 북미판 UNDUB CIA용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 설치용 CIA 하나로 동작(Luma 파일 불필요), 한글 키보드·이름 뒤 조사 자동 처리, 오프닝 자막·로고·그림 한글화. 정적 검사·에뮬레이터 확인, 실기 전체 플레이 미확인. 원본 CIA 미포함.
 
 ## 2026-11-24
 
