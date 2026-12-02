@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-02
+
+- [세계수의 미궁 V 한국어 패치 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.0): 최초 배포. 북미판 UNDUB CIA용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 설치용 CIA 하나로 동작(Luma 파일 불필요), 한글 키보드·이름 뒤 조사 자동 처리, 오프닝 자막·로고·그림 한글화. 정적 검사·에뮬레이터 확인, 실기 전체 플레이 미확인. 원본 CIA 미포함.
+
 ## 2026-11-24
 
 - [바이오하자드 1 디렉터스 컷 일반판 모던 컨트롤 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/re1dc-slps00998-modern--v1.0): 최초 배포. 일본판 SLPS-00998(듀얼쇼크 미대응판)용 DuckStation 게임 패치 파일과 Windows 영구 패처(.cue/.bin/.img/.chd 입력, 설치 불필요) 제공. 왼쪽 스틱 화면 기준 이동, 두 방식 동시 적용 금지. 사용자 DuckStation·실제 패드 실게임 확인(모든 난이도·캐릭터), 실기 PS1 미확인. 원본 이미지 미포함.
@@ -66,5 +70,3 @@
 - [드래곤 나이트 II 한국어 패치 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0)
 
 - [드래곤 나이트 II 한국어 패치 v1.0.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0.1)
-
-- [세계수의 미궁 V 한국어 패치 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.0)
