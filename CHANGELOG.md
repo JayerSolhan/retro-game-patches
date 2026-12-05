@@ -80,3 +80,5 @@
 - [세계수의 미궁 3 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo3-korean--v1.1)
 
 - [세계수의 미궁 한국어 패치 v1.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo1-korean--v1.2)
+
+- [세계수의 미궁 II 한국어 패치 v1.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo2-korean--v1.2)
