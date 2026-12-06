@@ -11,9 +11,9 @@
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eo1-korean--v1.2/Sekaiju_no_Meikyuu_Korean_v1.2.zip",
       "current_package": "Sekaiju_no_Meikyuu_Korean_v1.2.zip",
       "package_date": "2026-12-06",
-      "package_sha256": "81994bf6ba4ed7965e6ab564e21f418ab6f9281877ff47bdbcc2a850ed1cfa0f",
+      "package_sha256": "00899eec0e9006f845708b002f12194ce18f714c3d545c8bc81c491415c2e158",
       "input_rom_sha256": "e340096ac30a143df28262c312caccffe464882f2d24c1da72fe14010a44192d",
-      "output_rom_sha256": "33db7a70771dd2778b798680a8ac64c531a95e013df038db2f387fe25a2139d7",
+      "output_rom_sha256": "027df45a62d6e2275610fc202938c6712f227ff41660d8e3e4cf33127eb8605f",
       "original_edition": "Japan Rev0",
       "release_assets": [
         "Sekaiju_no_Meikyuu_Korean_v1.2.zip",
@@ -30,9 +30,9 @@
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eo2-korean--v1.2/Sekaiju_no_Meikyuu_II_Korean_v1.2.zip",
       "current_package": "Sekaiju_no_Meikyuu_II_Korean_v1.2.zip",
       "package_date": "2026-12-06",
-      "package_sha256": "918d9a6dd169999b54a00de3aeb790fa7d51a292b6d3f742c62cc6fb5fb1acf5",
+      "package_sha256": "525ba8e8601aa7420a956e785b2a9cbbe4b5d95521747a9f9648665c0160464e",
       "input_rom_sha256": "3e9876f8b4ad5634434424768e06c81d302d5d93d13efb25c13e750149419618",
-      "output_rom_sha256": "f499e11f3714136a585e2ee75651eb8a4bc0ebc3bbdaed97355f8fd5392dbc7b",
+      "output_rom_sha256": "cd66b05d0d08439797c764ce93febbee5326ad9b685a5e55809c96984df0f294",
       "original_edition": "Japan Rev1",
       "screen_qa": "USER_PASS_2026-11-10",
       "release_assets": [
