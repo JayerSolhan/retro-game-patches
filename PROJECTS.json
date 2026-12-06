@@ -47,6 +47,12 @@
       "current_public_version": "v1.1",
       "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo3-korean--v1.1",
       "category": "한글패치",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eo3-korean--v1.1/Sekaiju3_Korean_v1.1.zip",
+      "current_package": "Sekaiju3_Korean_v1.1.zip",
+      "package_date": "2026-12-07",
+      "package_sha256": "13a3d36f0d0540422510e85e8500b26e2c25764db8c2358c70834c3cbb8b09d5",
+      "input_rom_sha256": "2ecc2db5622dbff066360362b1050cd23b51e8b957ed97f1d510be5aa7ea1ced",
+      "output_rom_sha256": "f15fbf094fe6431e17ae089ceab1b673b865280b4201a067ff71da1cde76b183",
       "release_assets": [
         "Sekaiju3_Korean_v1.1.zip",
         "SHA256SUMS.txt"
