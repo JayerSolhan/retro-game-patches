@@ -304,10 +304,10 @@
       ],
       "current_package": "Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.0.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eo4-korean--v1.0/Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.0.zip",
-      "package_date": "2026-12-05",
-      "package_sha256": "866e2fec92d03d783110c04cd149cdcab32438404a60e652af0eb73a665ea799",
+      "package_date": "2026-12-06",
+      "package_sha256": "03851b9c0266e98ff44c0b7bcb4711489c017a5b043702b4a66f46872a11865b",
       "input_rom_sha256": "44f6836fcb5de97fc081a0534be186afa4fa31fc6a88a66d2e9832346767a618",
-      "output_rom_sha256": "e1a87406235241eee6f8482e3f754f2dc4696cec3c7e07c5291b23800eb97086",
+      "output_rom_sha256": "4a5e44c2c06d9b6c5542ee4ffa803d5984b8d47a192d40ab173cda1326fc90a8",
       "original_edition": "Japanese .3ds (title ID 0004000000080100)"
     },
     {
