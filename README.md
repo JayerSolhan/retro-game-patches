@@ -17,7 +17,7 @@
 | 세계수의 미궁 II 한국어 패치 | 닌텐도 DS | v1.2 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo2-korean--v1.2) |
 | 세계수의 미궁 III 한국어 패치 | 닌텐도 DS | v1.1 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo3-korean--v1.1) |
 | 세계수의 미궁 IV 한국어 패치 | 닌텐도 3DS | v1.0 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.0) |
-| 세계수의 미궁 V 한국어 패치 | 닌텐도 3DS | v1.1 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1) |
+| 세계수의 미궁 V 한국어 패치 | 닌텐도 3DS | v1.1 | 2026-12-11 | [한글패치 · 교체기](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1) |
 | 세계수의 미궁 X 한국어 패치 | 닌텐도 3DS | v1.0.5 | 2026-11-23 | [한글패치 · 교체기](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.5) |
 | 에이지 오브 엠파이어: 미솔로지 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-24 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/aoem-korean--v1.0) |
 | 에이지 오브 엠파이어: 에이지 오브 킹즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-23 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/aeke-korean--v1.0) |

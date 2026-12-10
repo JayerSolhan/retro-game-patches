@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-11
+
+- [세계수의 미궁 V 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1): 기존 한국어 패치(테스트판) 작업자의 승인을 얻어 업데이트한 v1.0의 다음 판. 북미판 추가 콘텐츠(DLC)의 구매 감사·퀘스트 완료 메시지 한국어화, 같은 끌어다 놓기 Windows 패처로 본편과 DLC를 모두 패치(해시로 자동 판별, 본편용·DLC용 xdelta 따로 포함). 옵션 화면 라벨 높이와 던전 A 버튼 행동 안내 위치 정리, 표기 정리. 선택 도구로 초상화·보이스 교체기 v1.0(Windows 64비트 EXE)을 같은 릴리스에 별도 ZIP으로 제공. 정적 검사·에뮬레이터 확인·Windows 적용 시험, 실기 전체 플레이 미확인. 원본 CIA 미포함.
+
 ## 2026-12-06
 
 - [세계수의 미궁 IV 한국어 패치 v1.0](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.0): 다른 분이 공개한 한국어 패치 v0.9.5를 이어받아 검수·수정한 업데이트판. 일본판 원본 .3ds용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 제어 코드 손상·미번역·창 넘침 수정, 번역 재검수와 용어·말투 통일, 세계수의 미궁 시리즈 한국어 패치와 이름·표기 통일, 몬스터 도감 목록 긴 이름 정리, 장비 빈 칸 표시 정리, 이름 뒤 조사 자동 처리, 한글 키보드 동작 수정, 던전 B 대시·전투 연출 속도(ANIMATION)·A 버튼 가속 추가(사용법은 README). v0.9.5 저장 데이터 이어 쓰기 가능. 정적 검사·에뮬레이터 확인·Windows 적용 시험, 실기 전체 플레이 미확인. 원본 롬 미포함.
@@ -77,5 +81,3 @@
 - [세계수의 미궁 한국어 패치 v1.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo1-korean--v1.2)
 
 - [세계수의 미궁 II 한국어 패치 v1.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo2-korean--v1.2)
-
-- [세계수의 미궁 V 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1)
