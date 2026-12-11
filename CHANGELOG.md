@@ -2,6 +2,7 @@
 
 ## 2026-12-11
 
+- [세계수의 미궁 한국어 패치 v1.3](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo1-korean--v1.3): v1.2의 다음 판. 미궁 안 캠프 메뉴에서 중단 저장(다시 켜면 타이틀 Continue로 이어하기) 추가, 상점 두 문제 수정(가방이 빈 상태에서 장비를 사서 바로 장착하면 멈추던 문제, 가방이 가득 찬 상태에서 장비를 사고 장착하지 않으면 다음 구매 때 돈만 빠지던 문제). 번역 문구는 v1.2와 같음. 게임 내 세이브 형식 유지. 같은 끌어다 놓기 Windows 패처(기본 PowerShell, 설치 불필요). 정적 검사·에뮬레이터 확인(DeSmuME·melonDS)·Windows 적용 시험, 실기 미확인. 원본 롬 미포함.
 - [다크 스파이어 한국어 패치 v1.0.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dark-spire-korean--v1.0.1): v1.0의 다음 판. 대사·안내 문장 다듬기(이벤트 대사 약 1,700곳·시스템 문구 약 110곳, 여는 큰따옴표 통일)와 줄바꿈·페이지 정리, 길드 작품명의 겹화살괄호 《 》가 보이지 않던 12px 글꼴 문자표 문제 수정, 동료 명단·공격 실패 메시지 줄바꿈 정리. 적용 방식을 북미판 원본용 xdelta와 끌어다 놓기 Windows 패처(기본 PowerShell, 설치 불필요)로 변경. v1.0 세이브 이어 쓰기 가능. 정적 검사·에뮬레이터 확인(부팅·길드 첫 장면·v1.0 세이브 불러오기)·Windows 적용 시험, 실기 전체 플레이 미확인. 원본 롬 미포함.
 - [세계수의 미궁 V 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1): 기존 한국어 패치(테스트판) 작업자의 승인을 얻어 업데이트한 v1.0의 다음 판. 북미판 추가 콘텐츠(DLC)의 구매 감사·퀘스트 완료 메시지 한국어화, 같은 끌어다 놓기 Windows 패처로 본편과 DLC를 모두 패치(해시로 자동 판별, 본편용·DLC용 xdelta 따로 포함). 옵션 화면 라벨 높이와 던전 A 버튼 행동 안내 위치 정리, 표기 정리. 선택 도구로 초상화·보이스 교체기 v1.0(Windows 64비트 EXE)을 같은 릴리스에 별도 ZIP으로 제공. 정적 검사·에뮬레이터 확인·Windows 적용 시험, 실기 전체 플레이 미확인. 원본 CIA 미포함.
 
