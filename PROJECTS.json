@@ -394,6 +394,25 @@
         "AOEM_Korean_Patch_v1.0_20261124.zip",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "id": "dark-spire-korean",
+      "title": "다크 스파이어 한국어 패치",
+      "platform": "닌텐도 DS",
+      "current_public_version": "v1.0.1",
+      "category": "한글패치",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/dark-spire-korean--v1.0.1",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/dark-spire-korean--v1.0.1/DarkSpire_Korean_v1.0.1_PATCH.zip",
+      "current_package": "DarkSpire_Korean_v1.0.1_PATCH.zip",
+      "package_date": "2026-12-11",
+      "package_sha256": "55a7c7c3ad7556fef502fb74584a886cc46f372bbbb89099ef651d54d269e3e7",
+      "input_rom_sha256": "3152b94c8f7e5a4b0d5582db74ace7e120afe1f6a95ee83b22c517ff1c4f9092",
+      "output_rom_sha256": "6df69e6fb7ca64e468cb4b088e5130b67de11d8a089ea4eaaed65c7ebe3a11b0",
+      "original_edition": "USA (YEAE)",
+      "release_assets": [
+        "DarkSpire_Korean_v1.0.1_PATCH.zip",
+        "SHA256SUMS.txt"
+      ]
     }
   ]
 }

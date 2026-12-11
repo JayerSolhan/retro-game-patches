@@ -8,7 +8,7 @@
 
 | 프로젝트 | 기종 | 배포 버전 | 최종 배포일 | 다운로드 |
 |---|---|---|---|---|
-| 다크 스파이어 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-09 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dark-spire-korean--v1.0) |
+| 다크 스파이어 한국어 패치 | 닌텐도 DS | v1.0.1 | 2026-12-11 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dark-spire-korean--v1.0.1) |
 | 드래곤 나이트 & 그래피티 한국어 패치 | PC엔진 CD | v1.0 | 2026-10-20 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-korean--v1.0) |
 | 드래곤 나이트 II 한국어 패치 | PC엔진 CD | v1.0.1 | 2026-11-23 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0.1) |
 | 레고 배틀즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-10-29 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/lego-battles-korean--v1.0) |
