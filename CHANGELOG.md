@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-15
+
+- [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 최초 배포(검수판). PSP 일본판 PSP The Best v1.01(ULJM08021) 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 대사·메뉴·아이템·퀘스트 전체 한국어, 한글 자판·이름 뒤 조사 자동 처리, 오프닝 영상·타이틀·상태창·전투 의성어·엔딩 로고·XMB 아이콘 그림 한글화. 실기는 커스텀 펌웨어 필요. 정적 검사·에뮬레이터 확인(PPSSPP, 초반 진행)·Windows 적용 시험, 전 구간 진행·엔딩·실기 미확인. 원본 ISO 미포함.
+
 ## 2026-12-11
 
 - [세계수의 미궁 한국어 패치 v1.3](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo1-korean--v1.3): v1.2의 다음 판. 미궁 안 캠프 메뉴에서 중단 저장(다시 켜면 타이틀 Continue로 이어하기) 추가, 상점 두 문제 수정(가방이 빈 상태에서 장비를 사서 바로 장착하면 멈추던 문제, 가방이 가득 찬 상태에서 장비를 사고 장착하지 않으면 다음 구매 때 돈만 빠지던 문제). 번역 문구는 v1.2와 같음. 게임 내 세이브 형식 유지. 같은 끌어다 놓기 Windows 패처(기본 PowerShell, 설치 불필요). 정적 검사·에뮬레이터 확인(DeSmuME·melonDS)·Windows 적용 시험, 실기 미확인. 원본 롬 미포함.
