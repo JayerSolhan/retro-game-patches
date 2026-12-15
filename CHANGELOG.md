@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 같은 v0.9 꾸러미 교체. 학생 목록 직업 약칭 두 글자로, 같은 화면 메뉴 항목 폭 맞춤, 던전 이름판 띄어쓰기(「토렌 R1」), 앨범 전적 항목 이름 겹침 수정. 정적 검사·에뮬레이터 확인·Windows 적용 시험 다시 통과, 전 구간 진행·엔딩·실기 미확인.
 - [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 최초 배포(검수판). PSP 일본판 PSP The Best v1.01(ULJM08021) 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 대사·메뉴·아이템·퀘스트 전체 한국어, 한글 자판·이름 뒤 조사 자동 처리, 오프닝 영상·타이틀·상태창·전투 의성어·엔딩 로고·XMB 아이콘 그림 한글화. 실기는 커스텀 펌웨어 필요. 정적 검사·에뮬레이터 확인(PPSSPP, 초반 진행)·Windows 적용 시험, 전 구간 진행·엔딩·실기 미확인. 원본 ISO 미포함.
 
 ## 2026-12-11
