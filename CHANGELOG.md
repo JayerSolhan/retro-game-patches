@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-16
+
+- [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 같은 v0.9 꾸러미 교체. 레벨업 능력치 문구를 「민첩이 올랐다!」·「민첩이 떨어졌다.」로 수정. 정적 검사·Windows 적용 시험 다시 통과, 바뀐 문구의 화면 확인·전 구간 진행·엔딩·실기 미확인.
+
 ## 2026-12-15
 
 - [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 같은 v0.9 꾸러미 교체. 학생 목록 직업 약칭 두 글자로, 같은 화면 메뉴 항목 폭 맞춤, 던전 이름판 띄어쓰기(「토렌 R1」), 앨범 전적 항목 이름 겹침 수정. 정적 검사·에뮬레이터 확인·Windows 적용 시험 다시 통과, 전 구간 진행·엔딩·실기 미확인.
