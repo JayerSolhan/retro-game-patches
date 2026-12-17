@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-18
+
+- [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 같은 v0.9 꾸러미 교체. 한글 로고 끝에 원제의 「。」를 살림(오프닝 영상·타이틀·엔딩 로고, XMB 아이콘·배경, 세이브 아이콘, XMB·세이브 제목 「검과 마법과 학원물。」), 오프닝 로고가 하얗게 사라지는 마지막 프레임의 테두리 색 얼룩 수정. 정적 검사·에뮬레이터 확인(오프닝·타이틀)·Windows 적용 시험 다시 통과, 전 구간 진행·엔딩·실기 미확인.
+
 ## 2026-12-16
 
 - [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 같은 v0.9 꾸러미 교체. 레벨업 능력치 문구를 「민첩이 올랐다!」·「민첩이 떨어졌다.」로 수정. 정적 검사·Windows 적용 시험 다시 통과, 바뀐 문구의 화면 확인·전 구간 진행·엔딩·실기 미확인.
