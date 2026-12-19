@@ -100,3 +100,5 @@
 - [드래곤 나이트 II 한국어 패치 v1.0.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0.2)
 
 - [드래곤 나이트 II 한국어 패치 v1.0.3](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0.3)
+
+- [세계수의 미궁 X 한국어 패치 v1.0.6](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.6)
