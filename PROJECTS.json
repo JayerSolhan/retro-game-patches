@@ -432,6 +432,27 @@
       "input_rom_sha256": "f835293552c189a08710507c153059565edfe9646a65311fce0528f02f61b5ff",
       "output_rom_sha256": "dc5738aa331c548ec3d70d3a34f276828b1f15f96293347b296977e2701ccbcf",
       "original_edition": "Japan PSP The Best v1.01 ISO (ULJM08021)"
+    },
+    {
+      "id": "busin-korean",
+      "title": "부신 위저드리 얼터너티브 한국어 패치",
+      "platform": "PS2",
+      "category": "한글패치",
+      "current_public_version": "v0.9",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/busin-korean--v0.9",
+      "release_assets": [
+        "Busin_Wizardry_Alternative_Korean_Patch_v0.9.zip",
+        "SHA256SUMS.txt"
+      ],
+      "current_package": "Busin_Wizardry_Alternative_Korean_Patch_v0.9.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/busin-korean--v0.9/Busin_Wizardry_Alternative_Korean_Patch_v0.9.zip",
+      "package_date": "2026-12-20",
+      "package_sha256": "21f86d20ec94ac9cef24d4128227ec332c86928c2cba80359b8529f887d43840",
+      "input_rom_sha256": "c260f5fd47c67ad4758e9723c3797facd8d0bd7a8ab9b2fd8300cc930ac94d55",
+      "output_rom_sha256": "bc4531705481ad36f84bec58e53effd77973a65cbb9e4acdb2e57b1b92e9cfa0",
+      "input_bin_sha256": "735c9de6b9661e1ba696bdf5c31699c5bfe43733bf6c4cdc9274940fe53c9b6b",
+      "output_bin_sha256": "fc087480308fba9e8a30335d565c043128f4d3fc5b24a296db901fb0bf7b6aaa",
+      "original_edition": "Japan PS2 SLPM-62098 (ISO 또는 BIN/CUE)"
     }
   ]
 }
