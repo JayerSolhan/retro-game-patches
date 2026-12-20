@@ -422,11 +422,11 @@
       "current_public_version": "v0.9",
       "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9",
       "release_assets": [
-        "Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9_20261220.zip",
+        "Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.zip",
         "SHA256SUMS.txt"
       ],
-      "current_package": "Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9_20261220.zip",
-      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/ken-mahou-gakuen-korean--v0.9/Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9_20261220.zip",
+      "current_package": "Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/ken-mahou-gakuen-korean--v0.9/Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.zip",
       "package_date": "2026-12-20",
       "package_sha256": "ea8fb84ba9e7072eb2648934c598008f2ac571b55a255981a2ccfafc0db7abd0",
       "input_rom_sha256": "f835293552c189a08710507c153059565edfe9646a65311fce0528f02f61b5ff",
