@@ -14,7 +14,7 @@
 | 드래곤 나이트 II 한국어 패치 | PC엔진 CD | v1.0.3 | 2026-12-21 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0.3) |
 | 레고 배틀즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-10-29 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/lego-battles-korean--v1.0) |
 | 마이트 앤 매직: 클래시 오브 히어로즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-10-25 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/mm-coh-korean--v1.0) |
-| 부신 위저드리 얼터너티브 한국어 패치 | PS2 | v0.9 | 2026-12-20 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/busin-korean--v0.9) |
+| 부신 위저드리 얼터너티브 한국어 패치 | PS2 | v0.9 | 2026-12-21 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/busin-korean--v0.9) |
 | 세계수의 미궁 한국어 패치 | 닌텐도 DS | v1.3 | 2026-12-11 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo1-korean--v1.3) |
 | 세계수의 미궁 II 한국어 패치 | 닌텐도 DS | v1.2 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo2-korean--v1.2) |
 | 세계수의 미궁 III 한국어 패치 | 닌텐도 DS | v1.1 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo3-korean--v1.1) |
