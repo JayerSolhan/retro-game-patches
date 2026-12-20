@@ -2,7 +2,7 @@
 
 ## 2026-12-21
 
-- [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 최초 배포(검수판). PSP 일본판 PSP The Best v1.01(ULJM08021) 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 대사·메뉴·아이템·퀘스트 전체 한국어, 한글 자판·이름 뒤 조사 자동 처리, 오프닝 영상·타이틀·상태창·책 화면·전투 의성어·엔딩 로고 그림 한글화, XMB 아이콘·배경·세이브 아이콘과 XMB·세이브 제목 「검과 마법과 학원물。」. 실기는 커스텀 펌웨어 필요. 정적 검사·에뮬레이터 확인(PPSSPP, 초반 진행)·Windows 적용 시험, 전 구간 진행·엔딩·실기 미확인. 원본 ISO 미포함.
+- [검과 마법과 학원물 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9): 최초 배포. PSP 일본판 PSP The Best v1.01(ULJM08021) 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 대사·메뉴·아이템·퀘스트 전체 한국어, 한글 자판·이름 뒤 조사 자동 처리, 오프닝 영상·타이틀·상태창·책 화면·전투 의성어·엔딩 로고 그림 한글화, XMB 아이콘·배경·세이브 아이콘과 XMB·세이브 제목 「검과 마법과 학원물。」. 실기는 커스텀 펌웨어 필요. 정적 검사·에뮬레이터 확인(PPSSPP, 초반 진행)·Windows 적용 시험, 전 구간 진행·엔딩·실기 미확인. 원본 ISO 미포함.
 
 ## 2026-12-20
 
