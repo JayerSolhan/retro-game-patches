@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-22
+
+- [세계수의 미궁 IV 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.1): v1.0의 다음 판. 전투 연출 배속(FAST·SONIC·A 버튼 가속) 중 보스가 2단계로 넘어갈 때 3DS 실기에서 꺼질 수 있던 문제 수정(같은 종류의 코드 함께 수정), README에 전투 AUTO와 BATTLE NOWAIT 안내 추가. 일본판 원본 .3ds용 xdelta와 끌어다 놓기 적용 도구, v1.0 적용 롬은 원본을 넣도록 안내.
+
 ## 2026-12-21
 
 - [부신 위저드리 얼터너티브 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/busin-korean--v0.9): 최초 배포(공개 시험판). PS2 일본판 SLPM-62098 원본 ISO·BIN/CUE용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요, 입력과 같은 형식으로 출력) 제공. 메뉴·마을·길드·상점·전투·아이템·마법·몬스터와 이벤트 대사·미궁 조사 문구·오프닝·엔딩 한국어, 그림 글자 한글화, 두벌식 한글 이름 입력, 이름 뒤 조사 자동 처리, 나눔바른고딕 Bold 글꼴. 디스크 크기는 원본과 같음. 정적 검사·에뮬레이터 확인(PCSX2, 화면별)·Windows 적용 시험, 전체 플레이·PS2 실기 미확인. 원본 디스크 이미지 미포함.
