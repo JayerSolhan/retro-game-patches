@@ -302,18 +302,18 @@
       "title": "세계수의 미궁 IV 한국어 패치",
       "platform": "닌텐도 3DS",
       "category": "한글패치",
-      "current_public_version": "v1.0",
-      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.0",
+      "current_public_version": "v1.1",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.1",
       "release_assets": [
-        "Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.0.zip",
+        "Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.1.zip",
         "SHA256SUMS.txt"
       ],
-      "current_package": "Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.0.zip",
-      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eo4-korean--v1.0/Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.0.zip",
-      "package_date": "2026-12-06",
-      "package_sha256": "e92f10f54e2ba6836cc833122ee300856a6a6984309cd63172ca481bea7b1172",
+      "current_package": "Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.1.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eo4-korean--v1.1/Etrian_Odyssey_IV_Sekaiju_no_Meikyuu_IV_Korean_Patch_v1.1.zip",
+      "package_date": "2026-12-22",
+      "package_sha256": "c02a8ba2be9630514c0b0823e163cf2bdf000f4e42d7fe9f688719d3c3090bf0",
       "input_rom_sha256": "44f6836fcb5de97fc081a0534be186afa4fa31fc6a88a66d2e9832346767a618",
-      "output_rom_sha256": "7e169e375cd8306a406ea679fe3d8daaf53d9c63d3fbea2eea85067f7ce13b7f",
+      "output_rom_sha256": "ca187acf9addc4488bf5c6d252eed0ad266b09757ae124d1368f535935d0c2d0",
       "original_edition": "Japanese .3ds (title ID 0004000000080100)"
     },
     {
