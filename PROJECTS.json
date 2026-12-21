@@ -447,11 +447,11 @@
       "current_package": "Busin_Wizardry_Alternative_Korean_Patch_v0.9.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/busin-korean--v0.9/Busin_Wizardry_Alternative_Korean_Patch_v0.9.zip",
       "package_date": "2026-12-21",
-      "package_sha256": "fd8d06c2d501499469c36483936aed38ebfb937983a9c3c21dbf0dcb51522975",
+      "package_sha256": "67c1b1cd137e083d631546367f16de258a2837607feb6f8ce9701300242fb131",
       "input_rom_sha256": "c260f5fd47c67ad4758e9723c3797facd8d0bd7a8ab9b2fd8300cc930ac94d55",
-      "output_rom_sha256": "418a99b3248589d75cb01c0fd28796a362bb92b0c25ce8b6fe7ad037b1b88b41",
+      "output_rom_sha256": "63f3584147d25c0f9d32e13280f6e07ffad6bcd87c611935fb2a5348e9c3cb3d",
       "input_bin_sha256": "735c9de6b9661e1ba696bdf5c31699c5bfe43733bf6c4cdc9274940fe53c9b6b",
-      "output_bin_sha256": "3d74931d04155903e73146c4c1b0b169a5da2d07beddae16e01530b647da7a78",
+      "output_bin_sha256": "36e4b3d406d2f4374425a0b0d11f02363019bacca814df35b31ec3f29fa6c877",
       "original_edition": "Japan PS2 SLPM-62098 (ISO 또는 BIN/CUE)"
     }
   ]
