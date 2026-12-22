@@ -292,10 +292,10 @@
         "SekaijuX_Nexus_PortraitVoiceEditor_x64.zip",
         "SHA256SUMS.txt"
       ],
-      "package_date": "2026-12-19",
+      "package_date": "2026-12-23",
       "current_package": "Etrian_Odyssey_Nexus_Sekaiju_no_Meikyuu_X_Korean_Patch_v1.0.6.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/eon-korean--v1.0.6/Etrian_Odyssey_Nexus_Sekaiju_no_Meikyuu_X_Korean_Patch_v1.0.6.zip",
-      "package_sha256": "32a9b7acb5b0470004bd2e73545fba0eee77b6e95125c70770fabc34f42264bd"
+      "package_sha256": "a801bb822473809d379ba7c40f02938da193fc20cb28f2e8cdc0a4adbf03250b"
     },
     {
       "id": "eo4-korean",
