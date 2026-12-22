@@ -2,7 +2,7 @@
 
 ## 2026-12-22
 
-- [세계수의 미궁 IV 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.1): v1.0의 다음 판. 전투 연출 배속(FAST·SONIC·A 버튼 가속) 중 보스가 2단계로 넘어갈 때 3DS 실기에서 꺼질 수 있던 문제 수정(같은 종류의 코드 함께 수정), README에 전투 AUTO와 BATTLE NOWAIT 안내 추가. 일본판 원본 .3ds용 xdelta와 끌어다 놓기 적용 도구, v1.0 적용 롬은 원본을 넣도록 안내.
+- [세계수의 미궁 IV 한국어 패치 v1.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.1): v1.0의 다음 판. 전투 연출 배속(FAST·SONIC·A 버튼 가속) 중 보스가 2단계로 넘어갈 때 꺼지거나 보스가 쓰러진 뒤 다음 화면으로 넘어가지 않을 수 있던 3DS 실기 제보 문제 수정, 옵션 BGM 곡 이름 37개와 남은 일본어 번역, README에 전투 AUTO와 BATTLE NOWAIT 안내 추가. 일본판 원본 .3ds용 xdelta와 끌어다 놓기 적용 도구, 한국어 패치를 이미 적용한 롬은 원본을 넣도록 안내.
 
 ## 2026-12-21
 
