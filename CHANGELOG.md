@@ -2,7 +2,7 @@
 
 ## 2026-12-23
 
-- [검과 마법과 학원물 한국어 패치 v0.9.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9.1): v0.9의 다음 판. 교복·구두·커프스와 그 연금서·환생서 등 아이템 39종의 이름을 「학원·학교·학부」로 변경(예: 파르 교복 → 학원 교복). 그 밖의 번역·그림·영상·글꼴은 v0.9와 같음. 일본판 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요), v0.9를 적용한 ISO는 원본을 넣도록 안내. 세이브는 그대로 이어서 사용. 정적 검사·에뮬레이터 확인(PPSSPP, 바뀐 이름 표시)·Windows 적용 시험, 전 구간 진행·엔딩·실기 미확인. 원본 ISO 미포함.
+- [검과 마법과 학원물 한국어 패치 v0.9.1](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9.1): v0.9의 다음 판. 교복·구두·커프스와 그 연금서·환생서 등 아이템 39종의 이름을 「학원·학교·학부」로 변경(예: 파르 교복 → 학원 교복). 글자 폭 계산 코드의 스택 크기를 PSP 규격(16바이트 단위)에 맞춤(화면 변화 없음). 그 밖의 번역·그림·영상·글꼴은 v0.9와 같음. 일본판 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요), v0.9를 적용한 ISO는 원본을 넣도록 안내. 세이브는 그대로 이어서 사용. 정적 검사·에뮬레이터 확인(PPSSPP, 바뀐 이름 표시)·Windows 적용 시험, 전 구간 진행·엔딩·실기 미확인. 원본 ISO 미포함.
 - [세계수의 미궁 X 한국어 패치 v1.0.6](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.6): 같은 v1.0.6 꾸러미 교체. 몬스터 이름 「스나토비 데미킨」을 「모래날림 금붕어」로 변경, 아이템 설명 오타 수정. 정적 검사·Windows 적용 시험 다시 통과, 바뀐 문구의 화면 확인·실기 미확인.
 
 ## 2026-12-22
