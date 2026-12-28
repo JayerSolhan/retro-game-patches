@@ -453,6 +453,25 @@
       "original_edition": "Japan PSP The Best v1.01 ISO (ULJM08029)"
     },
     {
+      "id": "ken-mahou-gakuen-3-korean",
+      "title": "검과 마법과 학원물。３ 한국어 패치",
+      "platform": "PSP",
+      "category": "한글패치",
+      "current_public_version": "v0.9",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-3-korean--v0.9",
+      "release_assets": [
+        "Ken_to_Mahou_to_Gakuen_Mono_3_Korean_Patch_v0.9.zip",
+        "SHA256SUMS.txt"
+      ],
+      "current_package": "Ken_to_Mahou_to_Gakuen_Mono_3_Korean_Patch_v0.9.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/ken-mahou-gakuen-3-korean--v0.9/Ken_to_Mahou_to_Gakuen_Mono_3_Korean_Patch_v0.9.zip",
+      "package_date": "2026-12-29",
+      "package_sha256": "92154ef04213901dbd2286a6b0766faa0d685dea2d29fbc40f1091f2a7a0e426",
+      "input_rom_sha256": "9a6e2463119efe1fe8a8216c00b056fa2cd271f0f8aa508124738610a1f1ab66",
+      "output_rom_sha256": "3a1d2eebb26fcbe9923a50630e3547b3bfbd3adc17337f8760ceddf86847fe40",
+      "original_edition": "Japan v1.02 ISO (ULJM05735)"
+    },
+    {
       "id": "ken-mahou-gakuen-shin-korean",
       "title": "신 검과 마법과 학원물 -시간의 학원- 한국어 패치",
       "platform": "PSP",
