@@ -453,6 +453,25 @@
       "original_edition": "Japan PSP The Best v1.01 ISO (ULJM08029)"
     },
     {
+      "id": "ken-mahou-gakuen-shin-korean",
+      "title": "신 검과 마법과 학원물 -시간의 학원- 한국어 패치",
+      "platform": "PSP",
+      "category": "한글패치",
+      "current_public_version": "v0.9",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-shin-korean--v0.9",
+      "release_assets": [
+        "Shin_Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.zip",
+        "SHA256SUMS.txt"
+      ],
+      "current_package": "Shin_Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/ken-mahou-gakuen-shin-korean--v0.9/Shin_Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.zip",
+      "package_date": "2026-12-28",
+      "package_sha256": "b6c4e1aae03af7c8f9ad56bd25590f14d94b11f42dc416c4bb6a5955e05237d7",
+      "input_rom_sha256": "8a46376b65394faac4c15070eb95ff03f20759846ad984888fef89c52944cb00",
+      "output_rom_sha256": "9d045a1dcdb9e26f6f7c9d8137a7b12bc8e91bb10003df0154a81d774b8bbd05",
+      "original_edition": "Japan v1.01 ISO (ULJM06117)"
+    },
+    {
       "id": "busin-korean",
       "title": "부신 위저드리 얼터너티브 한국어 패치",
       "platform": "PS2",
