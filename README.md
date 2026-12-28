@@ -21,7 +21,7 @@
 | 세계수의 미궁 한국어 패치 | 닌텐도 DS | v1.3 | 2026-12-11 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo1-korean--v1.3) |
 | 세계수의 미궁 II 한국어 패치 | 닌텐도 DS | v1.2 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo2-korean--v1.2) |
 | 세계수의 미궁 III 한국어 패치 | 닌텐도 DS | v1.1 | 2026-12-06 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo3-korean--v1.1) |
-| 세계수의 미궁 IV 한국어 패치 | 닌텐도 3DS | v1.1 | 2026-12-22 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.1) |
+| 세계수의 미궁 IV 한국어 패치 | 닌텐도 3DS | v1.2 | 2026-12-28 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.2) |
 | 세계수의 미궁 V 한국어 패치 | 닌텐도 3DS | v1.1 | 2026-12-11 | [한글패치 · 교체기](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1) |
 | 세계수의 미궁 X 한국어 패치 | 닌텐도 3DS | v1.0.6 | 2026-12-23 | [한글패치 · 교체기](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.6) |
 | 신석 검의 거리의 이방인 \~흑의 궁전\~ 한국어 패치 | 닌텐도 스위치 | v0.9 | 2026-12-28 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/stranger-city-korean--v0.9) |
