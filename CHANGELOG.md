@@ -1,5 +1,9 @@
 # 공개 배포 이력
 
+## 2026-12-29
+
+- [세계수의 미궁 X 한국어 패치 v1.0.6](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.6): 같은 v1.0.6 꾸러미 교체. 몬스터 이름 「바지리스크」를 「바실리스크」로 변경. 정적 검사·Windows 적용 시험 다시 통과, 바뀐 문구의 화면 확인·실기 미확인.
+
 ## 2026-12-28
 
 - [세계수의 미궁 IV 한국어 패치 v1.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.2): v1.1의 다음 판. 걸은 칸을 둘러싼 벽까지 자동으로 그리는 풀 오토맵(옵션 AUTO MAP의 FULL) 추가, 처음 값은 원래대로 ON. 지금까지의 변경이 모두 든 누적 패치로 일본판 원본 .3ds에 적용(xdelta와 끌어다 놓기 적용 도구), 한국어 패치를 이미 적용한 롬은 원본을 넣도록 안내. 에뮬레이터 확인, 3DS 실기 미확인.
