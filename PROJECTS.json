@@ -472,6 +472,25 @@
       "original_edition": "Japan v1.01 ISO (ULJM06117)"
     },
     {
+      "id": "ken-mahou-gakuen-final-korean",
+      "title": "검과 마법과 학원물 Final ～신입생은 공주님!～ 한국어 패치",
+      "platform": "PSP",
+      "category": "한글패치",
+      "current_public_version": "v0.9",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-final-korean--v0.9",
+      "release_assets": [
+        "Ken_to_Mahou_to_Gakuen_Mono_Final_Korean_Patch_v0.9.zip",
+        "SHA256SUMS.txt"
+      ],
+      "current_package": "Ken_to_Mahou_to_Gakuen_Mono_Final_Korean_Patch_v0.9.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/ken-mahou-gakuen-final-korean--v0.9/Ken_to_Mahou_to_Gakuen_Mono_Final_Korean_Patch_v0.9.zip",
+      "package_date": "2026-12-28",
+      "package_sha256": "efa8119dd788440a6c0cd2431c4507da86631c3cbe13537b1723823d1dbbdbfa",
+      "input_rom_sha256": "cc7b59e03a953fd88ca6b2b74be65e4c0ed7a87825d55025cf5690b3d0667fd8",
+      "output_rom_sha256": "c42bc1988138e1ba10b99dce252cb29fe4c718ee7be2a729d8cc07952a4e172d",
+      "original_edition": "Japan v1.01 ISO (ULJM05965)"
+    },
+    {
       "id": "busin-korean",
       "title": "부신 위저드리 얼터너티브 한국어 패치",
       "platform": "PS2",
