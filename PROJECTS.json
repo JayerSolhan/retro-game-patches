@@ -423,16 +423,14 @@
       "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9.1",
       "release_assets": [
         "Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.1.zip",
-        "Ken_to_Mahou_to_Gakuen_Mono_QoL_Option_for_Korean_v0.9.1.zip",
-        "SHA256SUMS.txt",
-        "SHA256SUMS_QoL.txt"
+        "SHA256SUMS.txt"
       ],
       "current_package": "Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.1.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/ken-mahou-gakuen-korean--v0.9.1/Ken_to_Mahou_to_Gakuen_Mono_Korean_Patch_v0.9.1.zip",
       "package_date": "2026-12-23",
-      "package_sha256": "f51de47740f3812a976cb3bf772669b567d8ee963226b1ae90d64838deb02f12",
+      "package_sha256": "72f0b3dbc6b6766bbe95c13b18865b42afd26e181d717d5f0475e1f56e0aa4a3",
       "input_rom_sha256": "f835293552c189a08710507c153059565edfe9646a65311fce0528f02f61b5ff",
-      "output_rom_sha256": "32b10d38bfedc737a9e0d49551e44c382a79ef9f878488d5408cfb5998b9e64d",
+      "output_rom_sha256": "84997792598b362f958f6cb27d077400155c285d69e995b5322488a8ef7d8027",
       "original_edition": "Japan PSP The Best v1.01 ISO (ULJM08021)"
     },
     {
