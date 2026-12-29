@@ -19,7 +19,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          echo '3249611277249d65f7e55aff90c32e19a90e72fb22c7e35774289c28b3780205  downloads/lego-battles-korean/v1.0/LEGO_Battles_Korean_Patch_v1.0_20261029.zip' | sha256sum -c -
+          echo 'e1b95ed2a9fa988934190d9f7e86473fa4fe28a36c78b889e0011646908934aa  downloads/lego-battles-korean/v1.0/LEGO_Battles_Korean_Patch_v1.0_20261029.zip' | sha256sum -c -
       - name: Create or update GitHub Release
         shell: bash
         env:

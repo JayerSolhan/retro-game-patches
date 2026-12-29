@@ -13,7 +13,7 @@ ZIP을 풀고 Windows에서는 북미판 정품 원본 `.nds` 파일을 `PATCH_L
 
 - **원본 SHA-256:** `4d2d71719b4588272cc8f48995f0bd4d9dcb5af0fdb67b0b645c72dcb8dcd489`
 - **패치 완료 SHA-256:** `073fd17ef87b9a5bde42ddb80cd802d42ddac3ce8958ef117b37957aa4e4ec1d`
-- **배포 ZIP SHA-256:** `3249611277249d65f7e55aff90c32e19a90e72fb22c7e35774289c28b3780205`
+- **배포 ZIP SHA-256:** `e1b95ed2a9fa988934190d9f7e86473fa4fe28a36c78b889e0011646908934aa`
 
 ROM·BIOS·세이브는 포함되지 않습니다. 전체 캠페인 전수 및 실물 NDS 기기 실행 검수는 완료하지 않았습니다. 배포 패처의 실제 원본 ROM/Windows 결합 테스트는 아직 미실시이며, BPS 합성 및 해시 검증과 Linux에서의 패처 로직 테스트는 PASS했습니다.
 

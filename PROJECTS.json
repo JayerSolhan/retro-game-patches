@@ -91,7 +91,7 @@
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/re1dc-slps00998-modern--v1.0/BIOHAZARD_DC_SLPS-00998_ModernControls_v1.0.zip",
       "current_package": "BIOHAZARD_DC_SLPS-00998_ModernControls_v1.0.zip",
       "package_date": "2026-11-24",
-      "package_sha256": "f7331e056289a52c8ea374a81525e9f86611e3c97f26de8255fe180878b870c5",
+      "package_sha256": "89b3639202e47edf3cf62140dbd85551412aeed51962075fe1f0f02bcf68ec71",
       "input_rom_sha256": "6b66cc76dcfd0b932c418ebfe07137b874ad093ca2c4e9a3badc23d1a57d6f2f",
       "output_rom_sha256": "173bc4f665093c86a60ce1a8f83dd3811cec4f24d3e829a7b924ce2a480ffa2a",
       "original_edition": "일본판 SLPS-00998 (듀얼쇼크 미대응판)",
@@ -233,7 +233,7 @@
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/onimusha2-modern--R07/ONIMUSHA2_modern_control_R07.zip",
       "current_package": "ONIMUSHA2_modern_control_R07.zip",
       "package_date": "2026-11-05",
-      "package_sha256": "c9afc2eed73f877d8fbef90748f9011fd41c672d6c0b7e0985f46c20fcf02fde",
+      "package_sha256": "603e93a5f69946634d18cc21f30296b58ed2401be5bbd6deaa0147b9de1792e4",
       "edition_note": "SLPM-67518; 치트+Windows 영구패처(ISO/CD CHD/DVD CHD); 사용자 P04 실게임 PASS, R07 재포장 단독 런타임 미검증"
     },
     {
@@ -564,7 +564,7 @@
       "current_package": "Yomi_o_Saku_Hana_Korean_Patch_v0.9_for_1.01.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/yomi-korean--v0.9/Yomi_o_Saku_Hana_Korean_Patch_v0.9_for_1.01.zip",
       "package_date": "2026-12-29",
-      "package_sha256": "384d5358639f3986159ae8a287170ef3f831ac55a6326f122690f7f962ed459e",
+      "package_sha256": "2c47b4984bba83f5ec7251d9504eeb167a089152b9512834bd33b8273e7cb3f7",
       "input_rom_sha256": null,
       "output_rom_sha256": null,
       "original_edition": "Japan Nintendo Switch 0100E640118C4000 1.00 / 1.01 (LayeredFS)"
