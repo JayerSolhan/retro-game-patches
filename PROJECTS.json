@@ -543,11 +543,11 @@
       ],
       "current_package": "Stranger_of_the_City_Black_Palace_Korean_Patch_v0.9.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/stranger-city-korean--v0.9/Stranger_of_the_City_Black_Palace_Korean_Patch_v0.9.zip",
-      "package_date": "2026-12-28",
-      "package_sha256": "1e2f15ef7dbabc6a6322daf59bf23db97fc5cac1cfcff5a0cd685c8952873b67",
-      "input_rom_sha256": "a8bcec00b294f2dcacf8d5f84be1e061971185ac596e4a470dc92a068c81c84e",
-      "output_rom_sha256": "0697a1e5f88ca3ca527f746816acc506507d4d8bc91bef5f67b64e94f367f42a",
-      "original_edition": "Japan Nintendo Switch 0100A4B0197FE000 v0 (NSP)"
+      "package_date": "2026-12-30",
+      "package_sha256": "e6e2610e9b0847518519c093da6b08b71fbb7e4081cfc1c90a7974063616d6f4",
+      "input_rom_sha256": null,
+      "output_rom_sha256": null,
+      "original_edition": "Japan Nintendo Switch 0100A4B0197FE000 1.0.0 (LayeredFS)"
     },
     {
       "id": "yomi-korean",

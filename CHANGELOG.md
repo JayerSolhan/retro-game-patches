@@ -21,7 +21,7 @@
 ## 2026-12-28
 
 - [세계수의 미궁 IV 한국어 패치 v1.2](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo4-korean--v1.2): v1.1의 다음 판. 걸은 칸을 둘러싼 벽까지 자동으로 그리는 풀 오토맵(옵션 AUTO MAP의 FULL) 추가, 처음 값은 원래대로 ON. 지금까지의 변경이 모두 든 누적 패치로 일본판 원본 .3ds에 적용(xdelta와 끌어다 놓기 적용 도구), 한국어 패치를 이미 적용한 롬은 원본을 넣도록 안내. 에뮬레이터 확인, 3DS 실기 미확인.
-- [신석 검의 거리의 이방인 \~흑의 궁전\~ 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/stranger-city-korean--v0.9): 최초 배포. 닌텐도 스위치 일본판(타이틀 ID 0100A4B0197FE000, 버전 0) 원본 NSP용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 메뉴·거리·길드·상점·전투·아이템·마법·의뢰 등 화면 글과 이벤트 대사 전체 한국어, 그림 글자와 오프닝·제작진 영상 자막 한글화, 두벌식 한글 이름 입력, 이름 뒤 조사 자동 처리, HOME 메뉴 아이콘·이름 한국어, LXGW WenKai KR 글꼴. 결과 NSP 크기는 원본과 같음. 정적 검사·에뮬레이터 확인(Ryujinx, 초반부 진행과 화면별, 대사 창 전체 대조)·Windows 적용 시험, 본편 전체 플레이·스위치 실기 미확인. 게임 원본 미포함.
+- [신석 검의 거리의 이방인 \~흑의 궁전\~ 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/stranger-city-korean--v0.9): 최초 배포. 닌텐도 스위치 일본판(타이틀 ID 0100A4B0197FE000, 게임 버전 1.0.0)에 덧씌우는 LayeredFS 방식. 스위치 본체는 atmosphere 폴더, 에뮬레이터는 모드 폴더에 복사. 메뉴·거리·길드·상점·전투·아이템·마법·의뢰 등 화면 글과 이벤트 대사 전체 한국어, 그림 글자와 오프닝·제작진 영상 자막 한글화, 두벌식 한글 이름 입력, 이름 뒤 조사 자동 처리, LXGW WenKai KR 글꼴. 정적 검사·에뮬레이터 확인(Ryujinx·Eden, 초반부 진행과 화면별, 대사 창 전체 대조), 본편 전체 플레이·스위치 실기 미확인. 게임 자체는 미포함.
 
 ## 2026-12-23
 
