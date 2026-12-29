@@ -13,7 +13,7 @@
 | 검과 마법과 학원물。３ 한국어 패치 | PSP | v0.9 | 2026-12-30 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-3-korean--v0.9) |
 | 신 검과 마법과 학원물 -시간의 학원- 한국어 패치 | PSP | v0.9 | 2026-12-30 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-shin-korean--v0.9) |
 | 검과 마법과 학원물 Final ～신입생은 공주님!～ 한국어 패치 | PSP | v0.9 | 2026-12-30 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-final-korean--v0.9) |
-| 다크 스파이어 한국어 패치 | 닌텐도 DS | v1.0.1 | 2026-12-11 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dark-spire-korean--v1.0.1) |
+| 다크 스파이어 한국어 패치 | 닌텐도 DS | v1.0.1 | 2026-12-30 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dark-spire-korean--v1.0.1) |
 | 드래곤 나이트 & 그래피티 한국어 패치 | PC엔진 CD | v1.0 | 2026-10-20 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-korean--v1.0) |
 | 드래곤 나이트 II 한국어 패치 | PC엔진 CD | v1.0.3 | 2026-12-21 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dragon-knight-2-korean--v1.0.3) |
 | 레고 배틀즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-10-29 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/lego-battles-korean--v1.0) |
