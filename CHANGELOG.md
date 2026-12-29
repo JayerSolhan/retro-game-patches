@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- [검과 마법과 학원물 편의 기능 옵션 (한국어 패치 v0.9.1용)](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-korean--v0.9.1): 최초 배포. 한국어 패치 v0.9.1로 만든 ISO에 적용하는 선택 패치(xdelta와 끌어다 놓기 적용 도구). 전투 빨리 감기(R), 앞 턴 되풀이(□), 모두 공격(L), 던전 빠르게 걷기(×)와 적 안 만나기(START), 입학 보너스 포인트 다시 뽑기(□). 버튼을 누르지 않으면 원래 게임과 같음. 한국어 패치 ZIP은 그대로. PSP 실기 미확인.
 - [검과 마법과 학원물。３ 한국어 패치 v0.9](https://github.com/JayerSolhan/retro-game-patches/releases/tag/ken-mahou-gakuen-3-korean--v0.9): 최초 배포. PSP 일본판 v1.02(ULJM05735) 원본 ISO용 xdelta와 끌어다 놓기 Windows 패처(xdelta3 동봉, 설치 불필요) 제공. 대사·메뉴·아이템·퀘스트·도감 전체 한국어, PSP 한국어 자판으로 이름 입력, 이름 뒤 조사 자동 처리, 오프닝 영상·타이틀·학교 로고·화면 라벨 그림과 강의 칠판 그림 한글화, 게임 데이터 설치를 써도 한국어, XMB 아이콘·배경·세이브 아이콘과 XMB·세이브 제목 「검과 마법과 학원물。３」. 이름과 용어는 시리즈 한국어 패치와 통일. 기숙사 「물품수령」과 타이틀 「PlayStation®Store」의 접속 창을 취소하면 PPSSPP에서 멈추던 문제를 고침. 결과 ISO 크기는 원본과 같음. 실기는 커스텀 펌웨어 필요. 정적 검사·에뮬레이터 확인(PPSSPP, 새 게임부터 첫 던전·전투·저장·이어하기·데이터 설치)·Windows 적용 시험, 후반 던전 일부와 엔딩 스태프롤은 바로 열어 확인, 처음부터 엔딩까지 이어서 하는 플레이·통신·실기는 미확인. 원본 ISO 미포함.
 - [세계수의 미궁 X 한국어 패치 v1.0.6](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.6): 같은 v1.0.6 꾸러미 교체. 몬스터 이름 「바지리스크」를 「바실리스크」로 변경. 정적 검사·Windows 적용 시험 다시 통과, 바뀐 문구의 화면 확인·실기 미확인.
 
