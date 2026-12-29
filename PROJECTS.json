@@ -550,6 +550,26 @@
       "input_rom_sha256": "a8bcec00b294f2dcacf8d5f84be1e061971185ac596e4a470dc92a068c81c84e",
       "output_rom_sha256": "0697a1e5f88ca3ca527f746816acc506507d4d8bc91bef5f67b64e94f367f42a",
       "original_edition": "Japan Nintendo Switch 0100A4B0197FE000 v0 (NSP)"
+    },
+    {
+      "id": "yomi-korean",
+      "title": "황천을 찢는 꽃 한국어 패치",
+      "platform": "닌텐도 스위치",
+      "category": "한글패치",
+      "current_public_version": "v0.9",
+      "download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/tag/yomi-korean--v0.9",
+      "release_assets": [
+        "Yomi_o_Saku_Hana_Korean_Patch_v0.9_for_1.01.zip",
+        "Yomi_o_Saku_Hana_Korean_Patch_v0.9_for_1.00.zip",
+        "SHA256SUMS.txt"
+      ],
+      "current_package": "Yomi_o_Saku_Hana_Korean_Patch_v0.9_for_1.01.zip",
+      "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/yomi-korean--v0.9/Yomi_o_Saku_Hana_Korean_Patch_v0.9_for_1.01.zip",
+      "package_date": "2026-12-29",
+      "package_sha256": "384d5358639f3986159ae8a287170ef3f831ac55a6326f122690f7f962ed459e",
+      "input_rom_sha256": null,
+      "output_rom_sha256": null,
+      "original_edition": "Japan Nintendo Switch 0100E640118C4000 1.00 / 1.01 (LayeredFS)"
     }
   ]
 }

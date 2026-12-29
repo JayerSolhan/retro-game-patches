@@ -29,6 +29,7 @@
 | 에이지 오브 엠파이어: 미솔로지 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-24 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/aoem-korean--v1.0) |
 | 에이지 오브 엠파이어: 에이지 오브 킹즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-23 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/aeke-korean--v1.0) |
 | 투하트2 던전 트래블러즈 한국어 패치 | PSP | v1.0 | 2026-10-22 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dungeon-travelers-korean--v1.0) |
+| 황천을 찢는 꽃 한국어 패치 | 닌텐도 스위치 | v0.9 | 2026-12-29 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/yomi-korean--v0.9) |
 
 ## 편의기능 패치
 
