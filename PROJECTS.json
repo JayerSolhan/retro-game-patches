@@ -602,11 +602,11 @@
       "current_package": "Arcus_I_II_III_Korean_Patch_v0.9.zip",
       "direct_download_url": "https://github.com/JayerSolhan/retro-game-patches/releases/download/arcus-korean--v0.9/Arcus_I_II_III_Korean_Patch_v0.9.zip",
       "package_date": "2027-01-02",
-      "package_sha256": "741e647be5c53c7396fb2c8fc89d5714ac5224f1e5aa7cf762aca5891ca064cd",
+      "package_sha256": "fe5c186794e2dc0951a816877aa8e06b8b5f617eb94ef700b270547a4bdd5989",
       "input_rom_sha256": "8a0136796f0332db0796f7e960ecb1f95fb8f722f688b75a591ebd6324f18fb1",
-      "output_rom_sha256": "f22146f0855287ea0bc4eb77b98b2bd7b8594c1116db5414afba77ffc50d0f95",
+      "output_rom_sha256": "419dcdb5c95724cface1ae65cfad06469df5e0825e6ead3be196d84e9da8cb25",
       "input_track1_sha256": "370ff3918c877a9f6bb61540203ddf702691b430e708690378c7cad15802665a",
-      "output_track1_sha256": "52b37eba598c096a3d22fd1e3eff67d1b1c7ba8fe9eeb5a12ba92ce6856d87b4",
+      "output_track1_sha256": "bb6fbd4daac21c9a3470b9a3276031c6d59e22dcc27aed87c78d293a1a9214ee",
       "original_edition": "Japan Mega-CD 「アークスI·II·III」 (CHD 또는 BIN/CUE, 21트랙)"
     }
   ]
