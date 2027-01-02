@@ -26,6 +26,7 @@
 | 세계수의 미궁 V 한국어 패치 | 닌텐도 3DS | v1.1 | 2026-12-11 | [한글패치 · 교체기](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eo5-korean--v1.1) |
 | 세계수의 미궁 X 한국어 패치 | 닌텐도 3DS | v1.0.6 | 2026-12-29 | [한글패치 · 교체기](https://github.com/JayerSolhan/retro-game-patches/releases/tag/eon-korean--v1.0.6) |
 | 신석 검의 거리의 이방인 \~흑의 궁전\~ 한국어 패치 | 닌텐도 스위치 | v0.9 | 2026-12-30 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/stranger-city-korean--v0.9) |
+| 아쿠스 1·2·3 한국어 패치 | 메가CD | v0.9 | 2027-01-02 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/arcus-korean--v0.9) |
 | 에이지 오브 엠파이어: 미솔로지 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-24 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/aoem-korean--v1.0) |
 | 에이지 오브 엠파이어: 에이지 오브 킹즈 한국어 패치 | 닌텐도 DS | v1.0 | 2026-11-23 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/aeke-korean--v1.0) |
 | 투하트2 던전 트래블러즈 한국어 패치 | PSP | v1.0 | 2026-10-22 | [다운로드](https://github.com/JayerSolhan/retro-game-patches/releases/tag/dungeon-travelers-korean--v1.0) |
